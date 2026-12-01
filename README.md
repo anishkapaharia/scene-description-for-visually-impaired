@@ -15,7 +15,10 @@ A note on limits: the system was not tested with blind users at the time. That g
 ## About the code
 
 The original code from 2017–18 is not kept.
-The code in this repository is a replication, written in 2026, following the original design as closely as I remember it: camera input, scene recognition, and one spoken sentence through text-to-speech.
+The code in this repository is a replication, written in 2026, following the original design as closely as I remember it: camera input, scene recognition, and a spoken description through text-to-speech.
 It is a recreation of the project, not the original source.
 
-The app uses CameraX for the camera, ML Kit image labeling for recognition, and Android text-to-speech for the spoken sentence.
+The app uses CameraX for the camera and Android text-to-speech for the spoken description.
+For recognition it sends the photo to Google's Gemini vision model, which reads the whole scene and writes a short description meant to be heard.
+That model is a modern stand-in. Nothing like it was available to me in 2017.
+If there is no Gemini key or no connection, the app falls back to on-device ML Kit image labeling.
