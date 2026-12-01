@@ -12,4 +12,10 @@ This project is where my interest in accessibility started. It later grew into m
 
 A note on limits: the system was not tested with blind users at the time. That gap is part of what my later work is about.
 
-No code is kept from this project. This page is a record of it.
+## About the code
+
+The original code from 2017–18 is not kept.
+The code in this repository is a replication, written in 2026, following the original design as closely as I remember it: camera input, scene recognition, and one spoken sentence through text-to-speech.
+It is a recreation of the project, not the original source.
+
+The app uses CameraX for the camera, ML Kit image labeling for recognition, and Android text-to-speech for the spoken sentence.
